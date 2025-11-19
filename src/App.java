@@ -1,0 +1,4 @@
+
+public enum App {WHATSAPP,INSTEGRAM,FACEBOOK
+
+}
